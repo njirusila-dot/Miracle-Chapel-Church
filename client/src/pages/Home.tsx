@@ -220,7 +220,7 @@ export default function Home() {
             <div className="visit-copy">
               <p>Whether you are looking for a church, asking for prayer, or simply curious, start with a message. Our team will help you find the right next step.</p>
               <div className="visit-contact-list">
-                <a href="mailto:hello@miraclechapel.org"><Mail size={18} strokeWidth={1.6} aria-hidden="true" /><span>Email the chapel team</span><ArrowUpRight size={15} aria-hidden="true" /></a>
+                <a href="mailto:njirusila@gmail.com"><Mail size={18} strokeWidth={1.6} aria-hidden="true" /><span>Email the chapel team</span><ArrowUpRight size={15} aria-hidden="true" /></a>
                 <a href="tel:+254000000000"><Phone size={18} strokeWidth={1.6} aria-hidden="true" /><span>Call for prayer & counselling</span><ArrowUpRight size={15} aria-hidden="true" /></a>
               </div>
               <p className="contact-note"><Sparkles size={15} strokeWidth={1.7} aria-hidden="true" /> Contact details can be updated here by the chapel team.</p>
