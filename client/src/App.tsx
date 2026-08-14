@@ -1,3 +1,5 @@
+// Miracle Chapel style note: keep the shell quiet and editorial — warm ivory, Miracle Teal,
+// burgundy, and antique gold; let the page read like a welcoming parish program.
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
